@@ -124,7 +124,7 @@ PDF / images ──► page image ──► text lines ──► reader ──�
 - **Roles and order.** Each line gets a role: body, heading, footnote, poetry, caption, table, code, running header
   or page number. Rules on geometry and text decide the role, with the layout regions as hints. Reading order is
   by column, right to left, with footnotes last and numbered notes in number order. On 120 hand-labelled pages
-  (80 held out) the roles are 91.7% right, the reading order 93.1% and the couplet pairs 98.4% (F1).
+  (80 held out) the roles are 91.7% right, the reading order 94.5% and the couplet pairs 98.4% (F1).
 - **Tables.** The table model reads the grid from the table's image: cells, rows, columns and merged cells. Each line
   our reader read goes into the cell it overlaps most, so the text inside the cells is ours. On 95 test tables it gets
   86% of the structure right, against 30% when rows and columns are guessed from where the text sits. Merged cells
